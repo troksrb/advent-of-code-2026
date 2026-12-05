@@ -47,10 +47,7 @@ int main() {
         printf("ID: %d | Frequency: %d\n", stacks[i].id, stacks[i].frequency);
         total_frequency += stacks[i].frequency;
     }
-
-
-    //printf("Total IDs : %d\n", counter);
-    //printf("Total Frequency: %d\n", total_frequency);
+    
 
     struct Ids first = {
         .id = 0,
