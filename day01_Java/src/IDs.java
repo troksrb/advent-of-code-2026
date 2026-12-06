@@ -7,4 +7,7 @@ public class IDs {
         this.frequency = frequency;
     }
 
+    public int getId() {
+        return id;
+    }
 }
