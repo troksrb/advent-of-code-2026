@@ -65,7 +65,7 @@ int main() {
 
     int s0lv3 = stacks[0].id * stacks[1].id * stacks[2].id;
 
-    printf("r3sult : %d\n", s0lv3);
+    printf("result : %d\n", s0lv3);
 
     return 0;
 }
