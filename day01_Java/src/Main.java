@@ -65,6 +65,10 @@ public class Main {
 
         System.out.println(total_fq == ids.length);
 
+        int r35 = first.id * second.id * third.id;
+
+        System.out.printf("r3sul7 : %d\n", r35);
+
         s.close();
     }
 }
