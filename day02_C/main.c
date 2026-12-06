@@ -59,8 +59,13 @@ int main() {
         stacks[min_index] = stacks[i];
         stacks[i] = temp;
 
-
     }
+
+    printf("Three weakest fqs: %d, %d, %d", stacks[0].frequency, stacks[1].frequency, stacks[2].frequency);
+
+    int s0lv3 = stacks[0].id * stacks[1].id * stacks[2].id;
+
+    printf("r3sult : %d\n", s0lv3);
 
     return 0;
 }
