@@ -1,4 +1,4 @@
-// trox advent if code 2026 day 02
+// trox advent if code 2026 day 01 part 2
 
 #include <stdio.h>
 
