@@ -7,22 +7,23 @@
 int main(void) {
 
     char pattern[] = "roygbv";
-    char start = 'v';
-    char target = 'o';
+    char start = 'y';
+    char target = 'b';
 
     int start_index = -1;
     int target_index = -1;
 
-    if (start_index == -1) {
-        printf("start index never found!\n");
-        return 1;
-    }
 
     for (int i = 0; pattern[i] != '\0' ; i++) {
             if (pattern[i] == start) {
                 start_index = i;
                 break;
             }
+    }
+
+    if (start_index == -1) {
+        printf("start index never found!\n");
+        return 1;
     }
 
     for (int i = start_index; pattern[i] != '\0' ; i++) {
