@@ -6,17 +6,14 @@
 
 int main(void) {
 
-    char pattern[256] = "roygbv";
+    char pattern[] = "roygbv";
     char target = 'g';
-
-    int distance = 0;
 
     for (int i = 0; pattern[i] != '\0' ; i++) {
         if (pattern[i] == target) {
-            printf("%d\n", distance);
+            printf("%d\n", i);
             break;
         }
-        distance++;
     }
 
     return 0;
