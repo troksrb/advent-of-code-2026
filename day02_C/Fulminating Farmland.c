@@ -7,14 +7,34 @@
 int main(void) {
 
     char pattern[] = "roygbv";
-    char target = 'g';
+    char start = 'v';
+    char target = 'o';
+
+    int start_index = -1;
+    int target_index = -1;
+
+    if (start_index == -1) {
+        printf("start index never found!\n");
+        return 1;
+    }
 
     for (int i = 0; pattern[i] != '\0' ; i++) {
+            if (pattern[i] == start) {
+                start_index = i;
+                break;
+            }
+    }
+
+    for (int i = start_index; pattern[i] != '\0' ; i++) {
         if (pattern[i] == target) {
-            printf("%d\n", i);
+            target_index = i;
             break;
         }
     }
+
+    int distance = target_index - start_index;
+
+    printf("%d\n", distance);
 
     return 0;
 
