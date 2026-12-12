@@ -7,8 +7,8 @@
 int main(void) {
 
     char pattern[] = "roygbv";
-    char start = 'y';
-    char target = 'b';
+    char start = 'b';
+    char target = 'o';
 
     int start_index = -1;
     int target_index = -1;
@@ -26,7 +26,8 @@ int main(void) {
         return 1;
     }
 
-    for (int i = start_index; pattern[i] != '\0' ; i++) {
+    for (int i = start_index; pattern[i] != '\0' ; i = (i+1) % (sizeof(pattern) - 1)) {
+        i++;
         if (pattern[i] == target) {
             target_index = i;
             break;
